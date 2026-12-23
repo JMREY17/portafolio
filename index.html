@@ -769,7 +769,7 @@ body.light .photo-cutout{box-shadow:0 30px 60px rgba(120,86,32,.35),inset 0 1px 
     <div class="parallax-stage">
       <div class="depth-frame" id="depthFrame" aria-label="Personaje mapache pachuco de traje rojo, cuerpo completo, en una calle de ciudad al atardecer">
             <canvas id="depthCanvas" aria-hidden="true"></canvas>
-            <img id="heroImg" src="./assets/mapache-complete.jpg" alt="Mapache pachuco de traje rojo, cuerpo completo, frente a un edificio clásico">
+            <img id="heroImg" src="./assets/mapache-completo.jpg" alt="Mapache pachuco de traje rojo, cuerpo completo, frente a un edificio clásico">
             <span class="depth-badge">Mi personaje · 3D</span>
           </div>
     </div>
@@ -954,7 +954,7 @@ if(!reduced){
 
   (function render3D(){
     curX+=(targetX-curX)*.085; curY+=(targetY-curY)*.085;
-    frame.style.transform=gyroOn?`rotateY(${(curX*10).toFixed(2)}deg) rotateX(${(-curY*8).toFixed(2)}deg)`:'rotateY(0deg) rotateX(0deg)';
+    frame.style.transform=`rotateY(${(curX*10).toFixed(2)}deg) rotateX(${(-curY*8).toFixed(2)}deg)`;
     heroImg.style.transform=`translate(${(-curX*14).toFixed(1)}px,${(-curY*10).toFixed(1)}px) scale(1.06)`;
     frame.style.setProperty('--gx',((curX*.5+.5)*100)+'%');
     frame.style.setProperty('--gy',((curY*.5+.5)*100)+'%');
@@ -1000,7 +1000,7 @@ if(!reduced){
   gl.enableVertexAttribArray(aPos);gl.vertexAttribPointer(aPos,2,gl.FLOAT,false,0,0);
   const U=n=>gl.getUniformLocation(prog,n);
   const load=src=>new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src});
-  Promise.all([load('./assets/mapache-complete.jpg'),load('./assets/mapache-depth.png')]).then(([img,dep])=>{
+  Promise.all([load('./assets/mapache-completo.jpg'),load('./assets/mapache-depth.png')]).then(([img,dep])=>{
     [[img,0],[dep,1]].forEach(([im,unit])=>{
       const tex=gl.createTexture();gl.activeTexture(gl.TEXTURE0+unit);gl.bindTexture(gl.TEXTURE_2D,tex);
       gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
@@ -1025,7 +1025,7 @@ if(!reduced){
     new IntersectionObserver(es=>{inView=es[0]?.isIntersecting??true},{threshold:.05}).observe(frame);
     (function draw(){
       if(inView&&!document.hidden){
-        gl.uniform2f(U('uMouse'),gyroOn?curX:0,gyroOn?curY:0); /* solo con el botón activado */
+        gl.uniform2f(U('uMouse'),curX,curY);
         gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
       }
       requestAnimationFrame(draw);
