@@ -4,259 +4,1164 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0e0c0a">
-<title>Rey Enrique Jiménez Mendoza | Portafolio laboral</title>
-<meta name="description" content="Perfil profesional de Rey Enrique Jiménez Mendoza: ventas, atención al cliente y operaciones comerciales.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230e0c0a'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23e8a33d' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='34' fill='%23e8a33d'%3ER%3C/text%3E%3C/svg%3E">
+
+<!-- ========================================================================
+     VISTA PREVIA PARA WHATSAPP, LINKEDIN Y REDES (OPEN GRAPH / TWITTER CARD)
+     - Título: 48 caracteres (menor a 60).
+     - Descripción: 115 caracteres (menor a 150).
+     - Imagen: ./assets/og-preview.jpg (1200x630 px, JPG, ~81 KB < 300 KB).
+     - URL absoluta requerida por WhatsApp/LinkedIn para mostrar la tarjeta.
+     - Nota de caché: si WhatsApp guarda una vista previa vieja al compartir,
+       agrega ?v=2 al final del enlace: https://jmrey17.github.io/portafolio/?v=2
+     ======================================================================== -->
+<title>Rey Enrique Jiménez Mendoza | Portafolio Laboral</title>
+<meta name="description" content="Ventas, Atención a Clientes y Diseño Gráfico en Coyoacán, CDMX. Experiencia en Benotto, OfficeMax y Bodega Aurrera.">
+<link rel="canonical" href="https://jmrey17.github.io/portafolio/">
+
+<meta property="og:title" content="Rey Enrique Jiménez Mendoza | Portafolio Laboral">
+<meta property="og:description" content="Ventas, Atención a Clientes y Diseño Gráfico en Coyoacán, CDMX. Experiencia en Benotto, OfficeMax y Bodega Aurrera.">
+<meta property="og:url" content="https://jmrey17.github.io/portafolio/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Portafolio · Rey Enrique Jiménez Mendoza">
+<meta property="og:image" content="https://jmrey17.github.io/portafolio/assets/og-preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rey Enrique Jiménez Mendoza — Ventas, Atención a Clientes y Diseño Gráfico en Coyoacán, CDMX">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rey Enrique Jiménez Mendoza | Portafolio Laboral">
+<meta name="twitter:description" content="Ventas, Atención a Clientes y Diseño Gráfico en Coyoacán, CDMX. Experiencia en Benotto, OfficeMax y Bodega Aurrera.">
+<meta name="twitter:image" content="https://jmrey17.github.io/portafolio/assets/og-preview.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-:root{
-  --bg:#0e0c0a; --surface:#171411; --surface2:#201b16; --line:#342c24;
-  --text:#f3ecdc; --muted:#b4a895; --gold:#e8a33d; --gold2:#f4bd63;
-  --red:#c8372d; --display:'Bricolage Grotesque',Georgia,sans-serif;
-  --body:'Instrument Sans',system-ui,sans-serif; --radius:20px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.65;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-button,a{-webkit-tap-highlight-color:transparent}
-:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-.wrap{width:min(1080px,90%);margin-inline:auto}
-section{padding:82px 0}
-h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.025em}
-h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:18px}
-h3{font-size:1.25rem}
-p{margin:0}
-.muted,.lead{color:var(--muted)}
-.lead{max-width:66ch;font-size:1.04rem}
-.eyebrow{color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
-nav{position:fixed;inset:0 0 auto;z-index:20;padding:14px 0;transition:.25s}
-nav.solid{background:rgba(14,12,10,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font-family:var(--display);font-weight:800;font-size:1.05rem}
-.brand span{color:var(--gold)}
-.links{display:flex;align-items:center;gap:22px;color:var(--muted);font-size:.9rem}
-.links a:hover{color:var(--gold)}
-.burger{display:none;background:none;border:0;color:var(--text);font-size:1.7rem;cursor:pointer}
-.hero{min-height:92svh;display:flex;align-items:center;padding:120px 0 70px;
-background-color:#0e0c0a;
-background-image:radial-gradient(700px 480px at 82% 28%,rgba(200,55,45,.18),transparent 65%),radial-gradient(650px 420px at 8% 95%,rgba(232,163,61,.12),transparent 65%)}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:58px}
-.hero h1{font-size:clamp(2.8rem,7vw,5.8rem);font-weight:800;margin:14px 0 18px}
-.hero h1 span{display:block;color:var(--gold)}
-.hero .intro{font-size:1.13rem;color:#ded4c2;max-width:58ch}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 23px;border-radius:999px;border:1px solid var(--gold);font-family:var(--body);font-weight:700;font-size:.94rem;cursor:pointer;transition:.2s}
-.btn.primary{background:var(--gold);color:#1a1307}
-.btn.primary:hover{background:var(--gold2);transform:translateY(-2px)}
-.btn.secondary{background:transparent;color:var(--gold)}
-.btn.secondary:hover{background:rgba(232,163,61,.1);transform:translateY(-2px)}
-.btn:disabled{opacity:.65;cursor:wait;transform:none}
-.photo{width:min(340px,100%);aspect-ratio:1;border-radius:50%;justify-self:center;overflow:hidden;border:2px solid var(--red);background:linear-gradient(145deg,#51201a,#1c100e);box-shadow:0 24px 70px #0008}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
-.section-alt{background-color:#171411;border-block:1px solid var(--line)}
-.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:58px;align-items:start}
-.section-heading{margin-bottom:28px}
-.section-heading .lead{margin-top:8px}
-.skill-list{list-style:none;display:grid;gap:12px;color:#ded4c2}
-.skill-list li{position:relative;padding-left:22px}
-.skill-list li:before{content:"";position:absolute;left:0;top:.78em;width:8px;height:2px;background:var(--gold)}
-.pill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
-.pill-list span{border:1px solid var(--line);background:#ffffff05;border-radius:999px;padding:7px 13px;color:#d9cfbd;font-size:.88rem}
-.jobs{display:grid;gap:14px}
-.job{--accent:var(--gold);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);background-color:#171411;overflow:hidden}
-.job summary{list-style:none;cursor:pointer;padding:20px 54px 20px 22px;position:relative;display:grid;gap:6px}
-.job summary::-webkit-details-marker{display:none}
-.job summary:after{content:"+";position:absolute;right:22px;top:18px;color:var(--accent);font-size:1.65rem;line-height:1}
-.job[open] summary:after{content:"−"}
-.job-date{display:inline-block;justify-self:start;background:var(--accent);color:#17110a;padding:3px 11px;border-radius:999px;font-size:.76rem;font-weight:800}
-.job h3{color:var(--accent);font-size:1.22rem}
-.job-place{color:var(--muted);font-size:.9rem}
-.job ul{list-style:none;padding:0 24px 22px;display:grid;gap:9px;color:#ded4c2}
-.job li{position:relative;padding-left:19px;font-size:.96rem}
-.job li:before{content:"";position:absolute;left:0;top:.72em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
-.education-card{padding:20px;border:1px solid var(--line);border-radius:var(--radius);background-color:#201b16}
-.education-card h3{margin-bottom:8px}
-.education-card p+p{margin-top:8px}
-.subheading{font-family:var(--display);font-size:1.25rem;margin:0 0 14px}
-.software-block+.software-block{margin-top:30px}
-.contact{text-align:center;background-color:#0e0c0a}
-.contact h2{font-size:clamp(2.6rem,7vw,4.7rem)}
-.contact .lead{margin:0 auto 28px}
-.contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
-.contact-card{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border:1px solid var(--line);border-radius:14px;background-color:#171411;transition:.2s}
-.contact-card:hover{border-color:var(--gold);transform:translateY(-2px)}
-footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center;background-color:#0e0c0a}
-footer a{color:var(--gold)}
-.footer-row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:10px}
-/* Controles discretos abajo solo para ti (descarga PDF y ver CV) */
-.owner-tools{display:inline-flex;align-items:center;gap:6px;margin-left:6px;opacity:.55;transition:opacity .2s}
-.owner-tools:hover,.owner-tools:focus-within{opacity:1}
-.mini-icon-btn{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:#171411;color:var(--gold);font-size:.82rem;cursor:pointer;transition:.2s;padding:0;line-height:1}
-.mini-icon-btn:hover{border-color:var(--gold);background:#201b16;transform:scale(1.08)}
-.mini-icon-btn:disabled{opacity:.5;cursor:wait}
+/* ========================================================================
+   SISTEMA DE DISEÑO — 5 FUNDAMENTOS UI
+   1. Whitespace: escala espacial consistente (--space-*).
+   2. Hierarchy: Bricolage Grotesque (display) + Instrument Sans (cuerpo).
+   3. 12-col Grid: sistema responsivo .grid-12 con spans .col-*.
+   4. Contrast: ratios WCAG AA/AAA verificados sobre fondo oscuro #0e0c0a.
+   5. Consistency: tokens unificados de radios, bordes, botones y enfoque.
+   ======================================================================== */
+:root {
+  /* Paleta (alto contraste sobre oscuro cálido) */
+  --bg: #0e0c0a;
+  --surface: #171411;
+  --surface2: #211c17;
+  --surface3: #2b241d;
+  --line: #382f26;
+  --line-strong: #4e4135;
 
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease}
-.reveal.visible{opacity:1;transform:none}
+  --text: #f5efe2;       /* ~17:1 sobre --bg */
+  --text-soft: #e0d6c4;  /* ~13:1 sobre --bg */
+  --muted: #c2b6a3;      /* ~8.5:1 sobre --surface */
 
-/* Estilos blindados durante exportación a PDF: respeta 100% los fondos oscuros y colores */
-body.exporting-pdf{
-  width:1080px !important;
-  max-width:1080px !important;
-  margin:0 auto !important;
-  background:#0e0c0a !important;
-  background-color:#0e0c0a !important;
-  color:#f3ecdc !important;
-}
-body.exporting-pdf #cv-export-area{
-  background:#0e0c0a !important;
-  background-color:#0e0c0a !important;
-  color:#f3ecdc !important;
-}
-body.exporting-pdf nav,
-body.exporting-pdf .hero-actions,
-body.exporting-pdf .burger,
-body.exporting-pdf .owner-tools,
-body.exporting-pdf .job summary:after{
-  display:none !important;
-}
-body.exporting-pdf .hero,
-body.exporting-pdf #experiencia,
-body.exporting-pdf .contact,
-body.exporting-pdf footer{
-  background:#0e0c0a !important;
-  background-color:#0e0c0a !important;
-  background-image:none !important;
-}
-body.exporting-pdf .section-alt,
-body.exporting-pdf .job,
-body.exporting-pdf .contact-card{
-  background:#171411 !important;
-  background-color:#171411 !important;
-}
-body.exporting-pdf .education-card{
-  background:#201b16 !important;
-  background-color:#201b16 !important;
-}
-body.exporting-pdf .hero{
-  min-height:auto !important;
-  padding:52px 0 44px !important;
-}
-body.exporting-pdf section{
-  padding:46px 0 !important;
-}
-body.exporting-pdf .reveal{
-  opacity:1 !important;
-  transform:none !important;
-}
-body.exporting-pdf .job summary{
-  padding-right:22px !important;
-}
-body.exporting-pdf .muted,
-body.exporting-pdf .lead,
-body.exporting-pdf .job-place{
-  color:#b4a895 !important;
-}
-body.exporting-pdf .intro,
-body.exporting-pdf .skill-list,
-body.exporting-pdf .job ul{
-  color:#ded4c2 !important;
+  --gold: #e8a33d;
+  --gold2: #f5c069;
+  --gold-ink: #1a1206;   /* ~9.8:1 sobre --gold */
+  --red: #c8372d;
+  --red-soft: #e5584e;
+
+  /* Tipografía */
+  --display: 'Bricolage Grotesque', Georgia, sans-serif;
+  --body: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+
+  /* Espaciado (whitespace) */
+  --space-xs: 8px;
+  --space-sm: 14px;
+  --space-md: 24px;
+  --space-lg: 36px;
+  --space-xl: 56px;
+  --space-section: clamp(72px, 9vw, 112px);
+
+  /* Radios y medidas consistentes */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+  --btn-h: 48px;
+  --container: 1160px;
+  --gutter: clamp(18px, 2.6vw, 28px);
 }
 
-@media(max-width:820px){
-  section{padding:64px 0}
-  .hero{min-height:auto;padding:112px 0 65px}
-  .hero-grid,.two-col{grid-template-columns:1fr;gap:34px}
-  .photo{width:min(260px,72%);grid-row:1}
-  .hero-copy{text-align:center}
-  .hero .intro{margin-inline:auto}
-  .hero-actions{justify-content:center}
-  .burger{display:block}
-  .links{display:none;position:absolute;top:58px;left:0;right:0;padding:20px 5%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px;font-size:1rem}
-  .links.open{display:flex}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  -webkit-text-size-adjust: 100%;
 }
-@media(max-width:480px){
-  .wrap{width:min(100% - 34px,1080px)}
-  .brand{font-size:.95rem}
-  .job summary{padding:17px 46px 17px 16px}
-  .job ul{padding:0 17px 19px}
-  .job li{font-size:.92rem}
-  .contact-card{width:100%;justify-content:center}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
 }
-@media(prefers-reduced-motion:reduce){
-  *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
-  .reveal{opacity:1;transform:none}
+
+a { color: inherit; text-decoration: none; }
+button, a { -webkit-tap-highlight-color: transparent; }
+img, canvas { display: block; max-width: 100%; }
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
 }
-@media print{
-  @page{margin:0}
-  nav,.hero-actions,.burger,.owner-tools,.job summary:after{display:none!important}
-  body,.hero,#experiencia,.contact,footer{background:#0e0c0a!important;color:#f3ecdc!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .section-alt,.job,.contact-card{background:#171411!important}
-  .reveal{opacity:1!important;transform:none!important}
-  section{padding:36px 0}
+
+/* ========================================================================
+   CONTENEDOR Y GRID RESPONSIVO DE 12 COLUMNAS
+   ======================================================================== */
+.wrap {
+  width: min(var(--container), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--gutter);
+  align-items: start;
+}
+.grid-12.items-center { align-items: center; }
+
+.col-12 { grid-column: span 12; }
+.col-8  { grid-column: span 8; }
+.col-7  { grid-column: span 7; }
+.col-6  { grid-column: span 6; }
+.col-5  { grid-column: span 5; }
+.col-4  { grid-column: span 4; }
+
+section { padding: var(--space-section) 0; }
+.section-alt {
+  background: var(--surface);
+  border-block: 1px solid var(--line);
+}
+
+/* ========================================================================
+   JERARQUÍA TIPOGRÁFICA
+   ======================================================================== */
+h1, h2, h3, h4 {
+  font-family: var(--display);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  color: var(--text);
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: clamp(2rem, 4.2vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.22;
+}
+
+.lead {
+  color: var(--text-soft);
+  font-size: 1.06rem;
+  line-height: 1.7;
+  max-width: 60ch;
+}
+
+.muted { color: var(--muted); }
+
+.section-heading {
+  margin-bottom: var(--space-lg);
+}
+
+/* ========================================================================
+   BOTONES CONSISTENTES
+   ======================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--btn-h);
+  padding: 0 24px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--gold);
+  font-family: var(--body);
+  font-weight: 700;
+  font-size: 0.94rem;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn.primary {
+  background: var(--gold);
+  color: var(--gold-ink);
+  border-color: var(--gold);
+}
+.btn.primary:hover {
+  background: var(--gold2);
+  border-color: var(--gold2);
+  transform: translateY(-2px);
+}
+
+.btn.secondary {
+  background: transparent;
+  color: var(--gold2);
+  border-color: var(--line-strong);
+}
+.btn.secondary:hover {
+  border-color: var(--gold);
+  background: rgba(232, 163, 61, 0.1);
+  color: var(--gold2);
+  transform: translateY(-2px);
+}
+
+.btn.subtle {
+  min-height: 38px;
+  padding: 0 16px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  background: rgba(23, 20, 17, 0.85);
+  color: var(--text-soft);
+  border-color: var(--line-strong);
+}
+.btn.subtle:hover {
+  border-color: var(--gold);
+  color: var(--gold2);
+}
+
+.btn[hidden],
+[hidden] {
+  display: none !important;
+}
+
+/* ========================================================================
+   NAVEGACIÓN SUPERIOR
+   ======================================================================== */
+nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 40;
+  padding: 16px 0;
+  transition: background-color 0.25s ease, border-color 0.25s ease, padding 0.25s ease;
+  border-bottom: 1px solid transparent;
+}
+
+nav.solid {
+  background: rgba(14, 12, 10, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom-color: var(--line);
+  padding: 12px 0;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.brand span { color: var(--gold); }
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+.links a {
+  transition: color 0.18s ease;
+  padding-block: 4px;
+}
+.links a:hover { color: var(--gold2); }
+
+.burger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-size: 1.45rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* ========================================================================
+   HERO CON DEPTH MAP PARALLAX (WEBGL)
+   ======================================================================== */
+.hero {
+  min-height: 92svh;
+  display: flex;
+  align-items: center;
+  padding: 128px 0 80px;
+  position: relative;
+  background:
+    radial-gradient(760px 520px at 78% 42%, rgba(200, 55, 45, 0.2), transparent 65%),
+    radial-gradient(640px 440px at 10% 92%, rgba(232, 163, 61, 0.11), transparent 65%);
+}
+
+.hero-copy .eyebrow { margin-bottom: 14px; }
+
+.hero h1 {
+  font-size: clamp(2.75rem, 6.2vw, 5.1rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+  margin-bottom: 22px;
+}
+.hero h1 span {
+  display: block;
+}
+.hero h1 .accent-name {
+  color: var(--gold);
+}
+
+.hero .intro {
+  font-size: 1.12rem;
+  line-height: 1.68;
+  color: var(--text-soft);
+  max-width: 52ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.hero-meta strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Retrato real de Rey en el Hero (arriba) */
+.hero-photo-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.hero-photo-frame {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  aspect-ratio: 3 / 4;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: #0d0f0f;
+  border: 1px solid var(--line-strong);
+  box-shadow:
+    0 32px 80px rgba(0, 0, 0, 0.62),
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+}
+
+.hero-photo-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  box-shadow:
+    inset 0 0 42px rgba(14, 12, 10, 0.42),
+    inset 0 -48px 56px rgba(14, 12, 10, 0.58);
+}
+
+.hero-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+
+/* Sección de cierre al final: Mapache Pachuco 3D (WebGL Depth Map Parallax) */
+.showcase-3d {
+  position: relative;
+  background:
+    radial-gradient(680px 460px at 74% 50%, rgba(200, 55, 45, 0.18), transparent 68%),
+    radial-gradient(560px 380px at 18% 82%, rgba(232, 163, 61, 0.10), transparent 65%),
+    var(--surface);
+  border-top: 1px solid var(--line);
+}
+
+.showcase-copy .lead {
+  margin-top: 6px;
+}
+
+.showcase-hint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+/* Marco 3D para el personaje mapache pachuco */
+.parallax-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.depth-frame {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1001 / 1024;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: linear-gradient(160deg, #271a18 0%, #15120f 100%);
+  border: 1px solid var(--line-strong);
+  box-shadow:
+    0 32px 80px rgba(0, 0, 0, 0.58),
+    0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+  touch-action: pan-y;
+}
+
+/* Viñeta sutil para fundir la foto con el estilo oscuro */
+.depth-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  box-shadow:
+    inset 0 0 46px rgba(14, 12, 10, 0.52),
+    inset 0 -36px 42px rgba(14, 12, 10, 0.42);
+}
+
+.depth-frame canvas,
+.depth-frame .depth-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.depth-frame .depth-fallback {
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.2s ease-out;
+}
+
+.depth-frame.webgl-ready .depth-fallback {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.parallax-caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.gyro-btn[hidden] { display: none; }
+
+/* ========================================================================
+   TARJETA HOLOGRÁFICA 3D (3 CAPAS: TILT + GLARE + FOIL)
+   Sin imágenes extra — puro HTML, CSS y variables dinámicas JS.
+   ======================================================================== */
+.holo-stage {
+  perspective: 1000px;
+  width: 100%;
+}
+
+.holo-card {
+  --rx: 0deg;
+  --ry: 0deg;
+  --mx: 50%;
+  --my: 50%;
+  --fx: 50%;
+  --fy: 50%;
+  --foil-opacity: 0.14;
+  --glare-opacity: 0;
+
+  position: relative;
+  border-radius: var(--radius-lg);
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.3s ease;
+  will-change: transform;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  background: linear-gradient(155deg, #251d17 0%, #16120f 55%, #1d1512 100%);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+
+.holo-card.is-active {
+  transition: transform 0.08s linear, border-color 0.2s ease, box-shadow 0.25s ease;
+  border-color: rgba(232, 163, 61, 0.55);
+  box-shadow: 0 32px 72px rgba(0, 0, 0, 0.62);
+}
+
+/* Capa 1: Contenido con ligera profundidad Z */
+.holo-content {
+  position: relative;
+  z-index: 1;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transform: translateZ(20px);
+}
+
+/* Capa 2: Glare — radial-gradient blanco centrado en el cursor */
+.holo-glare {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: inherit;
+  background: radial-gradient(
+    circle at var(--mx) var(--my),
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(255, 255, 255, 0.22) 24%,
+    transparent 58%
+  );
+  mix-blend-mode: overlay;
+  opacity: var(--glare-opacity);
+  transition: opacity 0.35s ease;
+}
+
+/* Capa 3: Foil holográfico arcoíris a 115° con color-dodge */
+.holo-foil {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  border-radius: inherit;
+  background-image: repeating-linear-gradient(
+    115deg,
+    rgba(255, 86, 86, 0.42) 0%,
+    rgba(255, 210, 74, 0.42) 10%,
+    rgba(94, 240, 178, 0.42) 20%,
+    rgba(86, 185, 255, 0.42) 30%,
+    rgba(196, 118, 255, 0.42) 40%,
+    rgba(255, 86, 86, 0.42) 50%
+  );
+  background-size: 240% 240%;
+  background-position: var(--fx) var(--fy);
+  mix-blend-mode: color-dodge;
+  opacity: var(--foil-opacity);
+  transition: opacity 0.35s ease;
+}
+
+.holo-card.is-active .holo-foil {
+  opacity: 0.6;
+}
+.holo-card.is-active .holo-glare {
+  opacity: 0.9;
+}
+
+/* Credencial holográfica principal (sección Perfil) */
+.credential-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.credential-chip {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold2);
+}
+.credential-id {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.credential-body {
+  padding: 24px 0 22px;
+}
+.credential-body h3 {
+  font-size: 1.65rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+.credential-role {
+  color: var(--gold2);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+.credential-note {
+  color: var(--text-soft);
+  font-size: 0.94rem;
+  line-height: 1.6;
+}
+.credential-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: auto;
+}
+.credential-stats dt {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+.credential-stats dd {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--text);
+  margin-top: 3px;
+}
+
+/* Tarjetas de proyectos/roles destacados (Benotto, OfficeMax, Bodega Aurrera) */
+.highlights-grid {
+  margin-top: var(--space-lg);
+}
+.highlight-card .holo-content {
+  padding: 24px;
+  gap: 10px;
+}
+.highlight-tag {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold2);
+}
+.highlight-card h3 {
+  font-size: 1.28rem;
+}
+.highlight-card p {
+  font-size: 0.94rem;
+  color: var(--text-soft);
+  line-height: 1.6;
+}
+.highlight-date {
+  margin-top: auto;
+  padding-top: 14px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* ========================================================================
+   LISTAS, CHIPS Y EXPERIENCIA
+   ======================================================================== */
+.subheading {
+  font-family: var(--display);
+  font-size: 1.28rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.skill-list {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  color: var(--text-soft);
+  font-size: 0.98rem;
+}
+.skill-list li {
+  position: relative;
+  padding-left: 22px;
+}
+.skill-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.75em;
+  width: 9px;
+  height: 2px;
+  background: var(--gold);
+}
+
+.pill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+.pill-list span {
+  border: 1px solid var(--line-strong);
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-pill);
+  padding: 8px 15px;
+  color: var(--text-soft);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+.jobs {
+  display: grid;
+  gap: 16px;
+}
+
+.job {
+  --accent: var(--gold);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  overflow: hidden;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.job:hover {
+  border-color: var(--line-strong);
+  border-left-color: var(--accent);
+  background: var(--surface2);
+}
+
+.job summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 22px 60px 22px 24px;
+  position: relative;
+  display: grid;
+  gap: 7px;
+}
+.job summary::-webkit-details-marker { display: none; }
+.job summary::after {
+  content: "+";
+  position: absolute;
+  right: 24px;
+  top: 22px;
+  color: var(--accent);
+  font-size: 1.65rem;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+.job[open] summary::after {
+  content: "−";
+}
+
+.job-date {
+  display: inline-block;
+  justify-self: start;
+  background: var(--accent);
+  color: #161009;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.job h3 {
+  color: var(--text);
+  font-size: 1.28rem;
+}
+.job-place {
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.job ul {
+  list-style: none;
+  padding: 4px 24px 24px;
+  display: grid;
+  gap: 10px;
+  color: var(--text-soft);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  margin-top: 2px;
+  padding-top: 18px;
+}
+.job li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+.job li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* Formación y bloques laterales */
+.education-card {
+  padding: 26px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+}
+.education-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.32rem;
+}
+.education-card p + p {
+  margin-top: 10px;
+  color: var(--text-soft);
+}
+
+.software-block + .software-block {
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+/* ========================================================================
+   CONTACTO Y FOOTER
+   ======================================================================== */
+.contact {
+  text-align: center;
+}
+.contact h2 {
+  font-size: clamp(2.5rem, 6vw, 4.4rem);
+}
+.contact .lead {
+  margin: 0 auto 32px;
+}
+
+.contact-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.contact-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 14px 26px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.96rem;
+  transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+.contact-card:hover {
+  border-color: var(--gold);
+  background: var(--surface2);
+  color: var(--gold2);
+  transform: translateY(-2px);
+}
+
+footer {
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.88rem;
+  text-align: center;
+}
+footer a {
+  color: var(--gold2);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Reveal sutil al hacer scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ========================================================================
+   RESPONSIVO (TABLET & MÓVIL)
+   ======================================================================== */
+@media (max-width: 960px) {
+  .col-7, .col-5, .col-8, .col-6, .col-4 {
+    grid-column: span 12;
+  }
+  .highlights-grid .col-4 {
+    grid-column: span 6;
+  }
+  .hero {
+    min-height: auto;
+    padding: 112px 0 68px;
+  }
+  .hero-photo-stage,
+  .parallax-stage {
+    order: -1;
+    margin-bottom: 12px;
+  }
+  .showcase-3d .parallax-stage {
+    order: -1;
+  }
+  .showcase-copy {
+    text-align: center;
+  }
+  .showcase-copy .lead {
+    margin-inline: auto;
+  }
+  .showcase-hint {
+    justify-content: center;
+  }
+  .hero-photo-frame {
+    max-width: 300px;
+  }
+  .depth-frame {
+    max-width: 340px;
+  }
+  .hero-copy {
+    text-align: center;
+  }
+  .hero .intro {
+    margin-inline: auto;
+  }
+  .hero-actions, .hero-meta {
+    justify-content: center;
+  }
+  .burger { display: inline-flex; }
+  .links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 20px 24px 24px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    font-size: 1rem;
+  }
+  .links.open { display: flex; }
+}
+
+@media (max-width: 640px) {
+  .wrap { width: min(var(--container), calc(100% - 32px)); }
+  .highlights-grid .col-4 { grid-column: span 12; }
+  .brand { font-size: 0.96rem; }
+  .hero-photo-frame { max-width: 260px; }
+  .depth-frame { max-width: 290px; }
+  .holo-content { padding: 22px; }
+  .credential-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .job summary { padding: 18px 50px 18px 18px; }
+  .job ul { padding: 16px 18px 20px; }
+  .contact-card { width: 100%; }
+}
+
+/* Accesibilidad: respeta prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .holo-card { transform: none !important; }
+  .holo-glare, .holo-foil { opacity: 0 !important; }
+}
+
+/* Impresión limpia como CV */
+@media print {
+  nav, .hero-actions, .burger, .gyro-btn, .parallax-caption, .holo-glare, .holo-foil { display: none !important; }
+  body { background: #fff; color: #111; }
+  .hero, .section-alt, .job, .education-card, .holo-card { background: #fff; color: #111; box-shadow: none; border-color: #ccc; }
+  .muted, .lead, .job-place, .job ul, .skill-list, .hero .intro, .credential-note, .highlight-card p { color: #333; }
+  h1, h2, h3, .brand, .hero h1 .accent-name { color: #111; }
+  .reveal { opacity: 1; transform: none; }
+  section { padding: 24px 0; break-inside: avoid; }
+  .job { break-inside: avoid; }
 }
 </style>
 </head>
 <body>
-<nav id="nav">
+
+<nav id="nav" aria-label="Navegación principal">
   <div class="wrap nav-inner">
     <a class="brand" href="#inicio">Rey Enrique <span>Jiménez Mendoza</span></a>
-    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="links">☰</button>
     <div class="links" id="links">
-      <a href="#perfil">Perfil</a><a href="#experiencia">Experiencia</a>
-      <a href="#formacion">Formación</a><a href="#habilidades">Habilidades</a><a href="#contacto">Contacto</a>
+      <a href="#perfil">Perfil</a>
+      <a href="#destacados">Destacados</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#mapache-3d">Mapache 3D</a>
     </div>
   </div>
 </nav>
 
-<div id="cv-export-area">
-  <header class="hero" id="inicio">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div class="grid-12 items-center">
+      <div class="hero-copy col-7">
         <p class="eyebrow" id="puesto"></p>
         <h1 id="nombre"></h1>
         <p class="intro" id="resumen"></p>
-        <div class="hero-actions" data-html2canvas-ignore="true">
+        <div class="hero-actions">
           <a class="btn primary" href="#contacto">Contáctame</a>
+          <a class="btn secondary" id="btnCV" href="#" target="_blank" rel="noopener">Ver mi CV</a>
+          <a class="btn secondary" href="#experiencia">Ver experiencia</a>
+        </div>
+        <div class="hero-meta">
+          <span><strong>Ubicación:</strong> Coyoacán, CDMX</span>
+          <span><strong>Disponibilidad:</strong> Presencial</span>
+          <span><strong>Enfoque:</strong> Ventas · Diseño · Operaciones</span>
         </div>
       </div>
-      <div class="photo"><img id="foto" alt="Retrato de Rey Enrique Jiménez Mendoza"></div>
-    </div>
-  </header>
 
-  <section class="section-alt" id="perfil">
-    <div class="wrap two-col">
-      <div class="reveal">
-        <p class="eyebrow">Presentación</p><h2>Perfil profesional</h2>
+      <!-- =================================================================
+           FOTO PRINCIPAL DE PERFIL (AL PRINCIPIO)
+           Ruta local optimizada para GitHub Pages: ./assets/foto-perfil.jpg
+           Respaldo Google Drive:
+           https://drive.google.com/file/d/1O2cNnap-2XGV-N7zFI1NGTmXe_lOZeSU/view
+           ================================================================= -->
+      <div class="hero-photo-stage col-5">
+        <div class="hero-photo-frame">
+          <img
+            id="fotoPerfil"
+            src="./assets/foto-perfil.jpg"
+            alt="Retrato de Rey Enrique Jiménez Mendoza"
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section-alt" id="perfil">
+  <div class="wrap">
+    <div class="grid-12 items-center">
+      <div class="col-7 reveal">
+        <p class="eyebrow">Presentación</p>
+        <h2>Perfil profesional</h2>
         <p class="lead" id="perfilTxt"></p>
-      </div>
-      <div class="reveal">
-        <h3 class="subheading">Competencias principales</h3>
-        <ul class="skill-list" id="competencias"></ul>
         <div class="pill-list" id="areas"></div>
+        <div style="margin-top: 32px;">
+          <h3 class="subheading">Competencias principales</h3>
+          <ul class="skill-list" id="competencias"></ul>
+        </div>
+      </div>
+
+      <!-- TARJETA HOLOGRÁFICA 3D PRINCIPAL (Tilt 15° + Glare + Foil 115°) -->
+      <div class="col-5 reveal">
+        <div class="holo-stage">
+          <article class="holo-card" data-holo aria-label="Tarjeta de presentación holográfica de Rey Enrique Jiménez Mendoza">
+            <div class="holo-content">
+              <div class="credential-top">
+                <span class="credential-chip">Perfil Verificado</span>
+                <span class="credential-id">CDMX · 2026</span>
+              </div>
+              <div class="credential-body">
+                <h3>Rey Enrique Jiménez</h3>
+                <p class="credential-role">Ventas · Atención a Clientes · Diseño Gráfico</p>
+                <p class="credential-note">Enfoque práctico en atención personalizada, asesoría comercial, producción gráfica e inventarios operativos en tienda.</p>
+              </div>
+              <dl class="credential-stats">
+                <div>
+                  <dt>Zona</dt>
+                  <dd>Coyoacán</dd>
+                </div>
+                <div>
+                  <dt>Base</dt>
+                  <dd>Asistente Dir.</dd>
+                </div>
+                <div>
+                  <dt>Contacto</dt>
+                  <dd>WhatsApp</dd>
+                </div>
+              </dl>
+            </div>
+            <div class="holo-glare" aria-hidden="true"></div>
+            <div class="holo-foil" aria-hidden="true"></div>
+          </article>
+        </div>
       </div>
     </div>
-  </section>
 
-  <section id="experiencia">
-    <div class="wrap">
-      <div class="section-heading reveal">
-        <p class="eyebrow">Trayectoria</p><h2>Experiencia laboral</h2>
-        <p class="lead">Experiencia en ventas, servicio al cliente y operación de tiendas. Selecciona cada puesto para conocer sus principales responsabilidades.</p>
+    <!-- TARJETAS HOLOGRÁFICAS DE PROYECTOS Y EXPERIENCIA DESTACADA -->
+    <div id="destacados" class="highlights-grid">
+      <div class="section-heading reveal" style="margin-bottom: 24px;">
+        <p class="eyebrow">Experiencia clave</p>
+        <h3 style="font-size: clamp(1.5rem, 2.8vw, 2rem);">Roles y proyectos destacados</h3>
       </div>
-      <div class="jobs" id="jobs"></div>
+      <div class="grid-12" id="highlightsContainer"></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="section-alt" id="formacion">
-    <div class="wrap two-col">
-      <div class="reveal">
-        <p class="eyebrow">Preparación</p><h2>Formación</h2>
+<section id="experiencia">
+  <div class="wrap">
+    <div class="section-heading reveal">
+      <p class="eyebrow">Trayectoria</p>
+      <h2>Experiencia laboral</h2>
+      <p class="lead">Experiencia en ventas, servicio al cliente y operación de tiendas. Selecciona cada puesto para conocer sus principales responsabilidades.</p>
+    </div>
+    <div class="jobs" id="jobs"></div>
+  </div>
+</section>
+
+<section class="section-alt" id="formacion">
+  <div class="wrap">
+    <div class="grid-12">
+      <div class="col-6 reveal">
+        <p class="eyebrow">Preparación</p>
+        <h2>Formación</h2>
         <div id="estudios"></div>
       </div>
-      <div class="reveal" id="habilidades">
+      <div class="col-6 reveal" id="habilidades">
         <div class="software-block">
           <h3 class="subheading">Herramientas digitales</h3>
           <ul class="skill-list" id="software"></ul>
@@ -267,42 +1172,95 @@ body.exporting-pdf .job ul{
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="contact" id="contacto">
-    <div class="wrap reveal">
-      <p class="eyebrow">Hablemos</p><h2>Contacto</h2>
-      <p class="lead">Estoy en búsqueda de una oportunidad laboral presencial en ventas, atención al cliente u operaciones comerciales. Será un gusto conversar sobre cómo puedo contribuir a tu equipo.</p>
-      <div class="contact-actions" id="channels"></div>
-    </div>
-  </section>
+<section class="contact" id="contacto">
+  <div class="wrap reveal">
+    <p class="eyebrow">Hablemos</p>
+    <h2>Contacto</h2>
+    <p class="lead">Estoy en búsqueda de una oportunidad laboral presencial en ventas, atención al cliente u operaciones comerciales. Será un gusto conversar sobre cómo puedo contribuir a tu equipo.</p>
+    <div class="contact-actions" id="channels"></div>
+  </div>
+</section>
 
-  <footer>
-    <div class="wrap footer-row">
-      <span>© <span id="yr"></span> Rey Enrique Jiménez Mendoza</span>
-      <!-- Botones discretos abajo solo para uso personal (no salen en el PDF) -->
-      <span class="owner-tools" data-html2canvas-ignore="true">
-        <button class="mini-icon-btn" id="btnDownloadPDF" type="button" title="Descargar esta página en PDF" aria-label="Descargar esta página en PDF">☺</button>
-        <a class="mini-icon-btn" id="btnCV" href="#" target="_blank" rel="noopener" title="Ver mi CV en PDF" aria-label="Ver mi CV en PDF">📄</a>
-      </span>
+<!-- ========================================================================
+     SECCIÓN FINAL — MAPACHE PACHUCO EN 3D (DEPTH MAP PARALLAX WEBGL)
+     Rutas locales configuradas en CONFIG.hero3D:
+     - Imagen principal: ./assets/mapache.png
+     - Depth map (escala de grises): ./assets/mapache-depth.png
+     Respaldo Google Drive:
+     https://drive.google.com/file/d/1wLFIKc9F1gas-MgrExWBYNOuoVmkhAz-/view
+     ======================================================================== -->
+<section class="showcase-3d" id="mapache-3d">
+  <div class="wrap">
+    <div class="grid-12 items-center">
+      <div class="showcase-copy col-6 reveal">
+        <p class="eyebrow">Identidad creativa · WebGL 3D</p>
+        <h2>Mi personaje en 3D</h2>
+        <p class="lead">Cierre interactivo con efecto de profundidad (<em>Depth Map Parallax</em>): reacciona suavemente al movimiento del cursor en computadora y al giroscopio en celular, sin modelos 3D pesados.</p>
+        <div class="showcase-hint">
+          <span id="parallaxHint">Mueve el cursor sobre el personaje para ver el efecto 3D</span>
+          <button type="button" class="btn subtle gyro-btn" id="btnGyro" hidden>Activar movimiento 3D</button>
+        </div>
+      </div>
+
+      <div class="parallax-stage col-6 reveal">
+        <div class="depth-frame" id="depthFrame" aria-label="Personaje interactivo 3D de Rey Enrique Jiménez Mendoza (mapache pachuco rojo)">
+          <canvas id="depthCanvas" aria-hidden="true"></canvas>
+          <img
+            id="fotoFallback"
+            class="depth-fallback"
+            src="./assets/mapache.png"
+            alt="Personaje mapache vestido de pachuco rojo representando el portafolio de Rey Enrique Jiménez Mendoza"
+          >
+        </div>
+      </div>
     </div>
-  </footer>
-</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    © <span id="yr"></span> Rey Enrique Jiménez Mendoza · Coyoacán, CDMX · <a id="creativeLink" href="#" target="_blank" rel="noopener">Portafolio creativo</a>
+  </div>
+</footer>
 
 <script>
-/* ==========================================================
+/* ========================================================================
    CONFIGURACIÓN EDITABLE
-   Modifica textos, fechas, enlaces y colores desde este bloque.
-   Puedes editar este archivo con Visual Studio Code.
-   ========================================================== */
+   Modifica textos, fechas, rutas locales y enlaces desde este bloque.
+   ======================================================================== */
 const CONFIG = {
   nombreLinea1: 'Rey Enrique',
   nombreLinea2: 'Jiménez Mendoza',
-  puesto: 'Ventas · Atención al cliente · Operaciones comerciales',
+  puesto: 'Ventas · Atención al cliente · Diseño Gráfico',
   resumen: 'Experiencia en atención al cliente, asesoría comercial, ventas en tienda y operaciones. Me caracterizo por la organización, la resolución de problemas y la capacidad de adaptarme a diferentes áreas de trabajo.',
   perfil: 'Profesional con experiencia en ventas, atención personalizada al cliente y operaciones comerciales. He participado en procesos de venta, manejo de mercancía, control de inventarios, resolución de incidencias y coordinación de actividades operativas. Cuento además con formación técnica en Asistente Directivo y conocimientos de herramientas digitales y diseño gráfico.',
-  foto: 'https://drive.google.com/file/d/1O2cNnap-2XGV-N7zFI1NGTmXe_lOZeSU/view?usp=drivesdk',
-  cv: '', // Pega aquí el enlace de tu CV limpio cuando lo tengas listo (ej. 'https://drive.google.com/file/d/TU_ID/view' o 'cv_rey.pdf'). Mientras esté vacío, el botón discreto de "Ver CV" permanece oculto.
+
+  /* ----------------------------------------------------------------------
+     FOTO PRINCIPAL DE PERFIL (HERO / ARRIBA)
+     Respaldo Google Drive:
+     https://drive.google.com/file/d/1O2cNnap-2XGV-N7zFI1NGTmXe_lOZeSU/view
+     ---------------------------------------------------------------------- */
+  fotoPerfil: './assets/foto-perfil.jpg',
+
+  /* ----------------------------------------------------------------------
+     RUTAS LOCALES PARA GITHUB PAGES (SECCIÓN FINAL — MAPACHE PACHUCO 3D)
+     Sube ambos archivos dentro de la carpeta /assets/ de tu repositorio:
+     - imagen:   ./assets/mapache.png       (foto principal del mapache)
+     - depthMap: ./assets/mapache-depth.png (blanco = cerca, negro = lejos)
+     - maxOffsetPx: desplazamiento máximo en píxeles (24px recomendado)
+     ---------------------------------------------------------------------- */
+  hero3D: {
+    imagen: './assets/mapache.png',
+    depthMap: './assets/mapache-depth.png',
+    maxOffsetPx: 24,
+    suavizado: 0.085
+  },
+
+  cv: '', // Pega aquí el enlace compartido de tu CV en PDF. Si queda vacío, el botón se oculta.
+  portafolioCreativo: 'index.html', // Cambia por tu enlace de RA Studio si lo deseas.
 
   contacto: {
     whatsapp: '525525451988',
@@ -310,7 +1268,7 @@ const CONFIG = {
     correo: 'jm.reyenrique@gmail.com'
   },
 
-  areas: ['Ventas en tienda', 'Atención al cliente', 'Operaciones comerciales', 'Apoyo administrativo'],
+  areas: ['Ventas en tienda', 'Atención al cliente', 'Diseño gráfico', 'Operaciones comerciales', 'Apoyo administrativo'],
 
   competencias: [
     'Atención personalizada y asesoramiento al cliente.',
@@ -319,6 +1277,27 @@ const CONFIG = {
     'Organización y control de inventarios.',
     'Trabajo colaborativo y autonomía operativa.',
     'Comunicación efectiva y seguimiento de procesos.'
+  ],
+
+  destacados: [
+    {
+      etiqueta: 'Ventas & Técnico',
+      titulo: 'Benotto División del Norte',
+      texto: 'Asesoría comercial personalizada en bicicletas y accesorios, cobro, ensamble, calibración y control de bodega.',
+      fecha: 'Abr 2026 – Oct 2026'
+    },
+    {
+      etiqueta: 'Diseño & Producción',
+      titulo: 'OfficeMax Pedregal',
+      texto: 'Atención a proyectos de impresión y diseño gráfico, supervisión de equipos, insumos y capacitación de asociados.',
+      fecha: 'Jun 2023 – Mar 2025'
+    },
+    {
+      etiqueta: 'Operaciones & Video',
+      titulo: 'Bodega Aurrera & Digital',
+      texto: 'Resolución de incidencias en tienda, entregas de alto valor y dominio de Photoshop, Illustrator, Filmora y OBS.',
+      fecha: 'Jun 2025 – Ene 2026'
+    }
   ],
 
   software: [
@@ -342,7 +1321,7 @@ const CONFIG = {
     {
       color: '#e8a33d',
       puesto: 'Asesor de Ventas y Técnico en Ensamble',
-      lugar: 'Comercializadora y Taller de Ciclismo , CDMX',
+      lugar: 'Distribuidora de Bicicletas Benotto, División del Norte, CDMX',
       fecha: 'Abril 2026 – Octubre 2026',
       puntos: [
         'Atención personalizada y asesoramiento comercial para identificar las necesidades del cliente y recomendar bicicletas y accesorios.',
@@ -352,7 +1331,7 @@ const CONFIG = {
       ]
     },
     {
-      color: '#3fa7d6',
+      color: '#4eb2df',
       puesto: 'Auxiliar Multifuncional',
       lugar: 'Bodega Aurrera, Los Reyes, Coyoacán, CDMX',
       fecha: 'Junio 2025 – Enero 2026',
@@ -364,7 +1343,7 @@ const CONFIG = {
       ]
     },
     {
-      color: '#e5484d',
+      color: '#e5584e',
       puesto: 'Diseñador Gráfico',
       lugar: 'OfficeMax, Pedregal de Carrasco, Coyoacán, CDMX',
       fecha: 'Junio 2023 – Marzo 2025',
@@ -376,7 +1355,7 @@ const CONFIG = {
       ]
     },
     {
-      color: '#5bbf8a',
+      color: '#63c994',
       puesto: 'Experiencia operativa y atención al cliente',
       lugar: 'McDonald’s, Chilim Balam, Six Flags, Trompos Extrem y taller de hojalatería, CDMX',
       fecha: '2015 – 2019',
@@ -388,14 +1367,22 @@ const CONFIG = {
     }
   ]
 };
-/* ====================== FIN DE CONFIGURACIÓN ====================== */
+/* ======================== FIN DE CONFIGURACIÓN ======================== */
 
 const $ = id => document.getElementById(id);
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ------------------------------------------------------------------------
+   RENDERIZADO DE CONTENIDO DINÁMICO
+   ------------------------------------------------------------------------ */
 $('puesto').textContent = CONFIG.puesto;
-$('nombre').innerHTML = `<span>${CONFIG.nombreLinea1}</span><span>${CONFIG.nombreLinea2}</span>`;
+$('nombre').innerHTML = `<span>${CONFIG.nombreLinea1}</span><span class="accent-name">${CONFIG.nombreLinea2}</span>`;
 $('resumen').textContent = CONFIG.resumen;
 $('perfilTxt').textContent = CONFIG.perfil;
 $('yr').textContent = new Date().getFullYear();
+if ($('fotoPerfil') && CONFIG.fotoPerfil) {
+  $('fotoPerfil').src = CONFIG.fotoPerfil;
+}
 
 function addList(id, items) {
   items.forEach(item => {
@@ -412,6 +1399,26 @@ CONFIG.areas.forEach(area => {
   const tag = document.createElement('span');
   tag.textContent = area;
   $('areas').appendChild(tag);
+});
+
+CONFIG.destacados.forEach(item => {
+  const col = document.createElement('div');
+  col.className = 'col-4 reveal';
+  col.innerHTML = `
+    <div class="holo-stage">
+      <article class="holo-card highlight-card" data-holo>
+        <div class="holo-content">
+          <span class="highlight-tag">${item.etiqueta}</span>
+          <h3>${item.titulo}</h3>
+          <p>${item.texto}</p>
+          <span class="highlight-date">${item.fecha}</span>
+        </div>
+        <div class="holo-glare" aria-hidden="true"></div>
+        <div class="holo-foil" aria-hidden="true"></div>
+      </article>
+    </div>
+  `;
+  $('highlightsContainer').appendChild(col);
 });
 
 CONFIG.estudios.forEach(item => {
@@ -432,7 +1439,7 @@ CONFIG.experiencia.forEach((job, index) => {
   const details = document.createElement('details');
   details.className = 'job reveal';
   details.style.setProperty('--accent', job.color);
-  if (index === 0) details.open = false;
+  if (index === 0) details.open = true;
 
   const summary = document.createElement('summary');
   const date = document.createElement('span');
@@ -474,110 +1481,365 @@ contactItems.forEach(item => {
   $('channels').appendChild(link);
 });
 
+$('creativeLink').href = CONFIG.portafolioCreativo;
+if (!CONFIG.portafolioCreativo || CONFIG.portafolioCreativo === '#') {
+  $('creativeLink').hidden = true;
+}
+
 function getDriveFileId(url) {
   const match = url.match(/\/d\/([a-zA-Z0-9_-]+)/) || url.match(/[?&]id=([a-zA-Z0-9_-]+)/);
   return match ? match[1] : null;
 }
-
 if (CONFIG.cv) {
   const id = getDriveFileId(CONFIG.cv);
   $('btnCV').href = id ? `https://drive.google.com/file/d/${id}/view` : CONFIG.cv;
-  $('btnCV').style.display = 'inline-flex';
 } else {
-  $('btnCV').style.display = 'none';
+  $('btnCV').hidden = true;
 }
 
-// Carga inteligente de fotografía de Google Drive con respaldos automáticos
-const fotoEl = $('foto');
-const drivePhotoId = getDriveFileId(CONFIG.foto);
-if (drivePhotoId) {
-  const fallbacks = [
-    `https://lh3.googleusercontent.com/d/${drivePhotoId}=w1000`,
-    `https://drive.google.com/thumbnail?id=${drivePhotoId}&sz=w1000`,
-    `https://drive.google.com/uc?export=view&id=${drivePhotoId}`
-  ];
-  let attempt = 0;
-  fotoEl.crossOrigin = 'anonymous';
-  fotoEl.src = fallbacks[attempt];
-  fotoEl.addEventListener('error', () => {
-    attempt++;
-    if (attempt < fallbacks.length) {
-      if (attempt === fallbacks.length - 1) fotoEl.removeAttribute('crossOrigin');
-      fotoEl.src = fallbacks[attempt];
-    } else {
-      fotoEl.alt = 'No se pudo cargar la fotografía. Verifica que el archivo en Google Drive tenga acceso público ("Cualquier persona con el enlace").';
-    }
-  });
-} else {
-  fotoEl.src = CONFIG.foto;
+/* ------------------------------------------------------------------------
+   CONTROL COMPARTIDO DE GIROSCOPIO (iOS con permiso + Android directo)
+   Alimenta tanto el Hero 3D WebGL como las Tarjetas Holográficas.
+   ------------------------------------------------------------------------ */
+const gyroState = { active: false, nx: 0, ny: 0, listeners: [] };
+const gyroBtn = $('btnGyro');
+const hintEl = $('parallaxHint');
+
+function clamp(v, min, max) {
+  return Math.max(min, Math.min(max, v));
 }
 
-// Exportación a PDF respetando colores oscuros originales y sin cortes de página
-$('btnDownloadPDF').addEventListener('click', async () => {
-  const btn = $('btnDownloadPDF');
-  const originalIcon = btn.textContent;
-  btn.disabled = true;
-  btn.textContent = '⏳';
+function onDeviceOrientation(event) {
+  if (event.gamma == null || event.beta == null) return;
+  // gamma: inclinación izquierda/derecha (-90..90)
+  // beta: inclinación adelante/atrás respecto a ~45° sosteniendo el celular
+  const nx = clamp(event.gamma / 28, -1, 1);
+  const ny = clamp((event.beta - 45) / 28, -1, 1);
+  gyroState.active = true;
+  gyroState.nx = nx;
+  gyroState.ny = ny;
+  gyroState.listeners.forEach(fn => fn(nx, ny));
+}
 
-  const element = $('cv-export-area');
-  const allJobs = Array.from(document.querySelectorAll('.job'));
-  const previousStates = allJobs.map(j => j.open);
+function enableGyroscope() {
+  window.addEventListener('deviceorientation', onDeviceOrientation, true);
+  gyroBtn.hidden = true;
+  if (hintEl) hintEl.textContent = 'Inclina tu celular para ver el efecto 3D';
+}
 
-  allJobs.forEach(j => { j.open = true; });
-  document.body.classList.add('exporting-pdf');
-  window.scrollTo(0, 0);
-
-  await new Promise(resolve => setTimeout(resolve, 400));
-
-  try {
-    const contentWidth = 1080;
-    const contentHeight = element.scrollHeight;
-    const pdfWidthMm = Math.round(contentWidth * 0.264583);
-    const pdfHeightMm = Math.round(contentHeight * 0.264583) + 2;
-
-    if (typeof html2pdf !== 'undefined') {
-      const opt = {
-        margin: 0,
-        filename: 'CV_Rey_Enrique_Jimenez_Mendoza.pdf',
-        image: { type: 'jpeg', quality: 0.98 },
-        html2canvas: {
-          scale: 2,
-          useCORS: true,
-          allowTaint: true,
-          backgroundColor: '#0e0c0a',
-          scrollX: 0,
-          scrollY: 0,
-          width: contentWidth,
-          height: contentHeight,
-          windowWidth: contentWidth,
-          onclone: (clonedDoc) => {
-            clonedDoc.documentElement.style.backgroundColor = '#0e0c0a';
-            clonedDoc.body.style.backgroundColor = '#0e0c0a';
-            const exportArea = clonedDoc.getElementById('cv-export-area');
-            if (exportArea) exportArea.style.backgroundColor = '#0e0c0a';
-          }
-        },
-        jsPDF: {
-          unit: 'mm',
-          format: [pdfWidthMm, pdfHeightMm],
-          orientation: pdfWidthMm > pdfHeightMm ? 'landscape' : 'portrait'
-        }
-      };
-      await html2pdf().set(opt).from(element).save();
-    } else {
-      window.print();
+if (!reducedMotion && 'DeviceOrientationEvent' in window) {
+  const isTouch = window.matchMedia('(pointer: coarse)').matches;
+  if (typeof DeviceOrientationEvent.requestPermission === 'function') {
+    if (isTouch) {
+      gyroBtn.hidden = false;
+      hintEl.textContent = 'Activa el sensor para mover el 3D al inclinar tu celular';
+      gyroBtn.addEventListener('click', () => {
+        DeviceOrientationEvent.requestPermission()
+          .then(result => {
+            if (result === 'granted') {
+              enableGyroscope();
+            } else {
+              gyroBtn.hidden = true;
+              hintEl.textContent = 'Desliza tu dedo sobre el personaje para ver el efecto 3D';
+            }
+          })
+          .catch(() => {
+            gyroBtn.hidden = true;
+          });
+      });
     }
-  } catch (err) {
-    console.error('Error al generar PDF:', err);
-    window.print();
-  } finally {
-    document.body.classList.remove('exporting-pdf');
-    allJobs.forEach((j, idx) => { j.open = previousStates[idx]; });
-    btn.disabled = false;
-    btn.textContent = originalIcon;
+  } else if (isTouch) {
+    enableGyroscope();
   }
-});
+}
 
+/* ------------------------------------------------------------------------
+   1. HERO 3D — DEPTH MAP PARALLAX CON WEBGL PURO
+   Desplaza cada píxel según el gris del depth map (blanco = cerca, negro = lejos)
+   multiplicado por la posición del cursor hasta un máximo exacto de 24px.
+   ------------------------------------------------------------------------ */
+(function initDepthParallax() {
+  const frame = $('depthFrame');
+  const canvas = $('depthCanvas');
+  const fallbackImg = $('fotoFallback');
+  fallbackImg.src = CONFIG.hero3D.imagen;
+
+  const gl = !reducedMotion
+    ? (canvas.getContext('webgl', { alpha: false, antialias: true, premultipliedAlpha: false })
+       || canvas.getContext('experimental-webgl'))
+    : null;
+
+  if (!gl) {
+    // Respaldo limpio sin WebGL (o con prefers-reduced-motion activo)
+    return;
+  }
+
+  const vertexSrc = `
+    attribute vec2 aPos;
+    varying vec2 vUv;
+    void main() {
+      vUv = aPos * 0.5 + 0.5;
+      vUv.y = 1.0 - vUv.y;
+      gl_Position = vec4(aPos, 0.0, 1.0);
+    }
+  `;
+
+  const fragmentSrc = `
+    precision mediump float;
+    varying vec2 vUv;
+    uniform sampler2D uImage;
+    uniform sampler2D uDepth;
+    uniform vec2 uMouse;
+    uniform vec2 uResolution;
+    uniform vec2 uImageSize;
+    uniform float uMaxOffsetPx;
+
+    vec2 coverUv(vec2 uv, vec2 res, vec2 imgSize) {
+      float rs = res.x / max(res.y, 1.0);
+      float is = imgSize.x / max(imgSize.y, 1.0);
+      vec2 scale = rs > is
+        ? vec2(1.0, is / rs)
+        : vec2(rs / is, 1.0);
+      return (uv - 0.5) * scale + 0.5;
+    }
+
+    void main() {
+      // Pequeño overscan (5%) para evitar bordes estirados al desplazar hasta 24px
+      vec2 baseUv = (coverUv(vUv, uResolution, uImageSize) - 0.5) * 0.94 + 0.5;
+
+      // Leer mapa de profundidad (blanco = 1.0 cerca, negro = 0.0 lejos)
+      float depth = texture2D(uDepth, clamp(baseUv, 0.0, 1.0)).r;
+
+      // Desplazamiento máximo en UV equivalente a uMaxOffsetPx (24px)
+      vec2 maxUvShift = vec2(uMaxOffsetPx) / max(uResolution, vec2(1.0));
+      vec2 shift = uMouse * (depth - 0.10) * maxUvShift;
+
+      vec2 finalUv = clamp(baseUv - shift, 0.002, 0.998);
+      vec4 color = texture2D(uImage, finalUv);
+      gl_FragColor = color;
+    }
+  `;
+
+  function compileShader(type, source) {
+    const shader = gl.createShader(type);
+    gl.shaderSource(shader, source);
+    gl.compileShader(shader);
+    if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
+      console.warn('Error en shader WebGL:', gl.getShaderInfoLog(shader));
+      return null;
+    }
+    return shader;
+  }
+
+  const vs = compileShader(gl.VERTEX_SHADER, vertexSrc);
+  const fs = compileShader(gl.FRAGMENT_SHADER, fragmentSrc);
+  if (!vs || !fs) return;
+
+  const program = gl.createProgram();
+  gl.attachShader(program, vs);
+  gl.attachShader(program, fs);
+  gl.linkProgram(program);
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+    console.warn('Error al enlazar programa WebGL:', gl.getProgramInfoLog(program));
+    return;
+  }
+  gl.useProgram(program);
+
+  const quad = new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]);
+  const buffer = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+  gl.bufferData(gl.ARRAY_BUFFER, quad, gl.STATIC_DRAW);
+
+  const aPos = gl.getAttribLocation(program, 'aPos');
+  gl.enableVertexAttribArray(aPos);
+  gl.vertexAttribPointer(aPos, 2, gl.FLOAT, false, 0, 0);
+
+  const uImage = gl.getUniformLocation(program, 'uImage');
+  const uDepth = gl.getUniformLocation(program, 'uDepth');
+  const uMouse = gl.getUniformLocation(program, 'uMouse');
+  const uResolution = gl.getUniformLocation(program, 'uResolution');
+  const uImageSize = gl.getUniformLocation(program, 'uImageSize');
+  const uMaxOffsetPx = gl.getUniformLocation(program, 'uMaxOffsetPx');
+
+  function loadImage(src) {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.onload = () => resolve(img);
+      img.onerror = () => reject(new Error(`No se pudo cargar ${src}`));
+      img.src = src;
+    });
+  }
+
+  function createTexture(img, unit) {
+    const tex = gl.createTexture();
+    gl.activeTexture(gl.TEXTURE0 + unit);
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+    return tex;
+  }
+
+  Promise.all([
+    loadImage(CONFIG.hero3D.imagen),
+    loadImage(CONFIG.hero3D.depthMap)
+  ]).then(([mainImg, depthImg]) => {
+    try {
+      createTexture(mainImg, 0);
+      createTexture(depthImg, 1);
+    } catch (err) {
+      console.warn('No se pudieron cargar las texturas WebGL (posible restricción file://):', err);
+      return;
+    }
+
+    gl.uniform1i(uImage, 0);
+    gl.uniform1i(uDepth, 1);
+    gl.uniform2f(uImageSize, mainImg.naturalWidth || 1001, mainImg.naturalHeight || 1024);
+
+    let dpr = Math.min(window.devicePixelRatio || 1, 2);
+    let viewW = 1, viewH = 1;
+
+    function resize() {
+      const rect = frame.getBoundingClientRect();
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      viewW = Math.max(1, Math.round(rect.width * dpr));
+      viewH = Math.max(1, Math.round(rect.height * dpr));
+      canvas.width = viewW;
+      canvas.height = viewH;
+      gl.viewport(0, 0, viewW, viewH);
+      gl.uniform2f(uResolution, viewW, viewH);
+      gl.uniform1f(uMaxOffsetPx, CONFIG.hero3D.maxOffsetPx * dpr);
+    }
+    resize();
+    window.addEventListener('resize', resize, { passive: true });
+
+    let targetX = 0, targetY = 0;
+    let curX = 0, curY = 0;
+    let isPointerInside = false;
+    let inView = true;
+
+    // Interacción suave con cursor / dedo sobre el hero
+    window.addEventListener('pointermove', e => {
+      if (e.pointerType === 'touch') return;
+      const rect = frame.getBoundingClientRect();
+      const cx = rect.left + rect.width * 0.5;
+      const cy = rect.top + rect.height * 0.5;
+      const nx = clamp((e.clientX - cx) / Math.max(rect.width * 0.85, 1), -1, 1);
+      const ny = clamp((e.clientY - cy) / Math.max(rect.height * 0.85, 1), -1, 1);
+      targetX = nx;
+      targetY = ny;
+      isPointerInside = true;
+    }, { passive: true });
+
+    document.addEventListener('pointerleave', () => {
+      isPointerInside = false;
+      if (!gyroState.active) {
+        targetX = 0;
+        targetY = 0;
+      }
+    });
+
+    frame.addEventListener('touchmove', e => {
+      if (!e.touches.length) return;
+      const t = e.touches[0];
+      const rect = frame.getBoundingClientRect();
+      targetX = clamp(((t.clientX - rect.left) / rect.width) * 2 - 1, -1, 1);
+      targetY = clamp(((t.clientY - rect.top) / rect.height) * 2 - 1, -1, 1);
+    }, { passive: true });
+
+    gyroState.listeners.push((nx, ny) => {
+      if (!isPointerInside) {
+        targetX = nx;
+        targetY = ny;
+      }
+    });
+
+    // Pausar render fuera de pantalla para ahorrar batería
+    const heroObs = new IntersectionObserver(entries => {
+      inView = entries[0]?.isIntersecting ?? true;
+    }, { threshold: 0.05 });
+    heroObs.observe(frame);
+
+    frame.classList.add('webgl-ready');
+
+    function render() {
+      if (inView && !document.hidden) {
+        const k = CONFIG.hero3D.suavizado;
+        curX += (targetX - curX) * k;
+        curY += (targetY - curY) * k;
+        gl.uniform2f(uMouse, curX, curY);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      }
+      requestAnimationFrame(render);
+    }
+    requestAnimationFrame(render);
+  }).catch(err => {
+    console.warn('Hero 3D en modo estático (verifica ./assets/mapache.png y ./assets/mapache-depth.png):', err.message);
+  });
+})();
+
+/* ------------------------------------------------------------------------
+   2. TARJETAS HOLOGRÁFICAS 3D (TILT 15° + GLARE + FOIL 115°)
+   ------------------------------------------------------------------------ */
+(function initHoloCards() {
+  if (reducedMotion) return;
+  const cards = document.querySelectorAll('[data-holo]');
+  const maxTilt = 15; // ±15° exactos
+
+  function applyTilt(card, nx, ny, active) {
+    // nx, ny en [-1, 1]
+    const rx = (-ny * maxTilt).toFixed(2);
+    const ry = (nx * maxTilt).toFixed(2);
+    const mx = ((nx * 0.5 + 0.5) * 100).toFixed(1);
+    const my = ((ny * 0.5 + 0.5) * 100).toFixed(1);
+    const fx = (50 + nx * 42).toFixed(1);
+    const fy = (50 + ny * 42).toFixed(1);
+
+    card.classList.toggle('is-active', active);
+    card.style.setProperty('--rx', `${rx}deg`);
+    card.style.setProperty('--ry', `${ry}deg`);
+    card.style.setProperty('--mx', `${mx}%`);
+    card.style.setProperty('--my', `${my}%`);
+    card.style.setProperty('--fx', `${fx}%`);
+    card.style.setProperty('--fy', `${fy}%`);
+  }
+
+  function resetTilt(card) {
+    card.classList.remove('is-active');
+    card.style.setProperty('--rx', '0deg');
+    card.style.setProperty('--ry', '0deg');
+    card.style.setProperty('--mx', '50%');
+    card.style.setProperty('--my', '50%');
+    card.style.setProperty('--fx', '50%');
+    card.style.setProperty('--fy', '50%');
+  }
+
+  cards.forEach(card => {
+    card.addEventListener('pointermove', e => {
+      if (e.pointerType === 'touch') return;
+      const rect = card.getBoundingClientRect();
+      const nx = clamp(((e.clientX - rect.left) / rect.width) * 2 - 1, -1, 1);
+      const ny = clamp(((e.clientY - rect.top) / rect.height) * 2 - 1, -1, 1);
+      applyTilt(card, nx, ny, true);
+    });
+
+    card.addEventListener('pointerleave', () => {
+      if (!gyroState.active) resetTilt(card);
+    });
+  });
+
+  // En móvil, las tarjetas holográficas responden al mismo giroscopio
+  gyroState.listeners.push((nx, ny) => {
+    cards.forEach(card => applyTilt(card, nx, ny, Math.abs(nx) + Math.abs(ny) > 0.08));
+  });
+})();
+
+/* ------------------------------------------------------------------------
+   REVEAL AL HACER SCROLL, NAV Y MENÚ MÓVIL
+   ------------------------------------------------------------------------ */
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -586,10 +1848,10 @@ const observer = new IntersectionObserver(entries => {
     }
   });
 }, { threshold: 0.08 });
-document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
 window.addEventListener('scroll', () => {
-  $('nav').classList.toggle('solid', window.scrollY > 30);
+  $('nav').classList.toggle('solid', window.scrollY > 28);
 }, { passive: true });
 
 $('burger').addEventListener('click', () => {
@@ -598,10 +1860,12 @@ $('burger').addEventListener('click', () => {
   $('burger').setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
   $('burger').textContent = isOpen ? '×' : '☰';
 });
-$('links').addEventListener('click', event => {
-  if (event.target.tagName === 'A') {
+
+$('links').addEventListener('click', e => {
+  if (e.target.tagName === 'A') {
     $('links').classList.remove('open');
     $('burger').setAttribute('aria-expanded', 'false');
+    $('burger').setAttribute('aria-label', 'Abrir menú');
     $('burger').textContent = '☰';
   }
 });
